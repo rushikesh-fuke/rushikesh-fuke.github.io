@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rushikesh Fuke — Data Analyst</title>
+<meta name="description" content="Rushikesh Fuke, Data Analyst. SQL, Python, Power BI and Excel projects: customer segmentation, HR analytics, customer satisfaction, profitability and healthcare data.">
+<style>
+:root{--bg:#070d1a;--card:rgba(18,28,48,.72);--line:#22314f;--text:#e8eef8;--muted:#9db0cc;--accent:#4da3ff;--accent2:#38d6a4;--accent3:#b388ff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden}
+#particles{position:fixed;inset:0;z-index:0;pointer-events:none}
+.glow{position:fixed;width:560px;height:560px;border-radius:50%;filter:blur(130px);opacity:.35;z-index:0;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+.glow.a{background:#1d5fd6;top:-180px;left:-120px}
+.glow.b{background:#0e7a5f;bottom:-220px;right:-140px;animation-delay:-7s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(90px,60px) scale(1.15)}}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+header{min-height:92vh;display:flex;align-items:center;text-align:center}
+.hero{width:100%;padding:60px 0}
+.badge{display:inline-block;border:1px solid var(--line);background:rgba(56,214,164,.08);border-radius:999px;padding:6px 16px;color:var(--accent2);font-size:.85rem;margin-bottom:22px;animation:fadeUp .8s ease both}
+.badge i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent2);margin-right:8px;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(56,214,164,.55)}70%{box-shadow:0 0 0 9px rgba(56,214,164,0)}100%{box-shadow:0 0 0 0 rgba(56,214,164,0)}}
+h1{font-size:clamp(2.6rem,7vw,4.4rem);letter-spacing:-1px;line-height:1.08;animation:fadeUp .8s .1s ease both}
+h1 .grad{background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3),var(--accent));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+.role{font-size:clamp(1.05rem,3vw,1.4rem);color:var(--muted);margin:16px 0 6px;min-height:1.7em;animation:fadeUp .8s .2s ease both}
+.role b{color:var(--text)}
+.cursor{display:inline-block;width:3px;height:1.05em;background:var(--accent2);vertical-align:-.15em;margin-left:3px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.intro{max-width:640px;margin:10px auto 0;color:var(--muted);animation:fadeUp .8s .3s ease both}
+.btns{margin-top:30px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;animation:fadeUp .8s .4s ease both}
+.btn{display:inline-block;padding:12px 26px;border-radius:12px;text-decoration:none;font-weight:600;transition:transform .25s,box-shadow .25s}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent2));color:#04101f}
+.btn.primary:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(77,163,255,.4)}
+.btn.ghost{border:1px solid var(--line);color:var(--text);background:rgba(18,28,48,.5)}
+.btn.ghost:hover{transform:translateY(-3px);border-color:var(--accent)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:8px 0 10px}
+.statbox{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;text-align:center;backdrop-filter:blur(8px)}
+.statbox .num{font-size:2rem;font-weight:800;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.statbox .lbl{color:var(--muted);font-size:.88rem}
+section{padding:56px 0 10px}
+h2{font-size:1.9rem;margin-bottom:8px}
+h2 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin-bottom:26px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;backdrop-filter:blur(8px);transition:border-color .3s,box-shadow .3s;transform-style:preserve-3d;will-change:transform}
+.card:hover{border-color:rgba(77,163,255,.65);box-shadow:0 20px 44px rgba(0,0,0,.45),0 0 0 1px rgba(77,163,255,.25)}
+.card h3{font-size:1.18rem;margin-bottom:8px}
+.card p{color:var(--muted);font-size:.95rem}
+.bigstat{font-size:1.65rem;font-weight:800;color:var(--accent2);margin:16px 0 2px}
+.bars{margin:18px 0 4px;display:flex;align-items:flex-end;gap:7px;height:56px}
+.bar{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--accent),rgba(77,163,255,.25));height:8%;transition:height 1.2s cubic-bezier(.22,1,.36,1)}
+.bar.g{background:linear-gradient(180deg,var(--accent2),rgba(56,214,164,.25))}
+.bar.p{background:linear-gradient(180deg,var(--accent3),rgba(179,136,255,.25))}
+.tags{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}
+.tag{font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--muted)}
+.repo{display:inline-block;margin-top:18px;color:var(--accent);text-decoration:none;font-weight:700;font-size:.94rem}
+.repo:hover{color:var(--accent2)}
+.skills{display:flex;gap:11px;flex-wrap:wrap}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px 20px;font-weight:600;transition:transform .25s,border-color .25s}
+.skill:hover{transform:translateY(-4px) scale(1.04);border-color:var(--accent2)}
+.about p{color:var(--muted);max-width:740px;margin-bottom:13px}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.contact a.card{text-decoration:none;color:var(--text);display:block}
+.contact .label{color:var(--muted);font-size:.85rem}
+.contact .value{font-weight:600;word-break:break-all}
+footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;position:relative;z-index:1}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+@media(max-width:560px){header{min-height:auto}.hero{padding:64px 0 30px}}
+</style>
+</head>
+<body>
+<canvas id="particles"></canvas>
+<div class="glow a"></div><div class="glow b"></div>
+
+<header>
+<div class="wrap hero">
+<div class="badge"><i></i>Open to Data Analyst roles across India, including remote</div>
+<h1>Rushikesh <span class="grad">Fuke</span></h1>
+<div class="role">Data Analyst — I turn data into <b id="typed"></b><span class="cursor"></span></div>
+<p class="intro">SQL, Python, Power BI and Excel projects that answer real business questions — customer segmentation, HR analytics, customer satisfaction, profitability and healthcare data.</p>
+<div class="btns">
+<a class="btn primary" href="#projects">View Projects ↓</a>
+<a class="btn ghost" href="https://github.com/rushikesh-fuke" target="_blank" rel="noopener">GitHub</a>
+<a class="btn ghost" href="mailto:rushikeshfuke128@gmail.com">Email Me</a>
+</div>
+</div>
+</header>
+
+<div class="wrap">
+<div class="stats reveal">
+<div class="statbox"><div class="num" data-count="5">0</div><div class="lbl">Analytics Projects</div></div>
+<div class="statbox"><div class="num" data-count="32941">0</div><div class="lbl">Support Interactions Analysed</div></div>
+<div class="statbox"><div class="num" data-count="22214">0</div><div class="lbl">Employee Records Reviewed</div></div>
+<div class="statbox"><div class="num" data-count="3900">0</div><div class="lbl">Shoppers Segmented</div></div>
+</div>
+</div>
+
+<section id="projects">
+<div class="wrap">
+<h2 class="reveal">Featured <span>Projects</span></h2>
+<p class="sub reveal">Every project starts with a business question — and ends with a finding a team can act on.</p>
+<div class="grid">
+
+<div class="card tilt reveal">
+<h3>Customer Membership Analytics</h3>
+<p>Which shoppers would benefit from a membership trial? Compared four customer groups by buying behaviour to find the strongest trial segment.</p>
+<div class="bars" data-bars="38,100,88,92"></div>
+<div class="bigstat">3,900 shoppers</div>
+<p>4 customer segments found with K-means clustering; Footwear flagged as the first category to test discounts on (+$2.72 average spend).</p>
+<div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Excel</span></div>
+<a class="repo" href="https://github.com/rushikesh-fuke/customer-membership-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+
+<div class="card tilt reveal">
+<h3>Customer Support Analytics</h3>
+<p>Across support interactions, one question changed the average score — what does a zero mean? Separated real satisfaction signals from data artefacts.</p>
+<div class="bars" data-bars="55,72,64,95"></div>
+<div class="bigstat">32,941 interactions</div>
+<p>71.22% of contacts were billing questions; 51.87% negative sentiment; average CSAT 5.55 on non-zero scores (62.75% of records scored zero).</p>
+<div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
+<a class="repo" href="https://github.com/rushikesh-fuke/customer-support-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+
+<div class="card tilt reveal">
+<h3>HR Analytics</h3>
+<p>Can we trust the employee exit numbers? Validated employee records and quantified a data-quality issue that could inflate exit counts.</p>
+<div class="bars" data-bars="80,46,68,58"></div>
+<div class="bigstat">22,214 records</div>
+<p>1,007 future termination dates found; Engineering is the largest department (30.10%), 75.25% work at Headquarters.</p>
+<div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
+<a class="repo" href="https://github.com/rushikesh-fuke/hr-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+
+<div class="card tilt reveal">
+<h3>Startup Profitability Analytics</h3>
+<p>Which types of spending were most closely linked to profit? Compared R&amp;D, administration and marketing spend across startups in three US states.</p>
+<div class="bars" data-bars="92,40,62,78"></div>
+<div class="bigstat">50 startups</div>
+<p>Regression and visual analysis of spend vs profit.</p>
+<div class="tags"><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Power BI</span></div>
+<a class="repo" href="https://github.com/rushikesh-fuke/startup-profitability-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+
+<div class="card tilt reveal">
+<h3>Healthcare Admissions Analytics</h3>
+<p>How do repeat admissions and same-day discharges show up across hospital records? Multi-table joins and aggregation on admissions data.</p>
+<div class="bars" data-bars="48,86,54,70"></div>
+<div class="bigstat">MySQL reporting</div>
+<p>Repeat admissions and same-day discharges surfaced for operations.</p>
+<div class="tags"><span class="tag">MySQL</span><span class="tag">Joins</span><span class="tag">Aggregation</span></div>
+<a class="repo" href="https://github.com/rushikesh-fuke/healthcare-admissions-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2 class="reveal">Technical <span>Skills</span></h2>
+<p class="sub reveal">Tools I use to clean, query, analyse and visualise data.</p>
+<div class="skills reveal">
+<span class="skill">SQL / MySQL</span><span class="skill">Python</span><span class="skill">pandas</span><span class="skill">Power BI</span><span class="skill">Excel</span><span class="skill">Data Cleaning</span><span class="skill">EDA</span><span class="skill">KPI Dashboards</span><span class="skill">Statistical Analysis</span><span class="skill">Customer Segmentation</span>
+</div>
+</div>
+</section>
+
+<section class="about">
+<div class="wrap">
+<h2 class="reveal">About <span>Me</span></h2>
+<p class="reveal">I'm a Data Analyst based in Chhatrapati Sambhajinagar, Maharashtra, India, trained through the Certified Data Analyst Program at DataMites, with a B.Tech in Agricultural Engineering from Maharashtra Institute of Technology (2022–2026).</p>
+<p class="reveal">My projects focus on the business question first: segmenting customers for a membership trial, checking whether HR exit numbers can be trusted, and finding what a zero score does to customer satisfaction averages. I speak English, Hindi and Marathi.</p>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2 class="reveal">Get in <span>Touch</span></h2>
+<p class="sub reveal">Open to Data Analyst roles across India, including remote opportunities.</p>
+<div class="contact">
+<a class="card reveal" href="mailto:rushikeshfuke128@gmail.com"><div class="label">Email</div><div class="value">rushikeshfuke128@gmail.com</div></a>
+<a class="card reveal" href="https://github.com/rushikesh-fuke" target="_blank" rel="noopener"><div class="label">GitHub</div><div class="value">github.com/rushikesh-fuke</div></a>
+<div class="card reveal"><div class="label">Location</div><div class="value">Chhatrapati Sambhajinagar, Maharashtra, India</div></div>
+</div>
+</div>
+</section>
+
+<footer>© Rushikesh Fuke · Data Analyst · Built with data, coffee and curiosity</footer>
+
+<script>
+// Typing effect
+const words=['decisions.','dashboards.','insights.','growth.'];
+const typed=document.getElementById('typed');let wi=0,ci=0,del=false;
+(function type(){const w=words[wi];typed.textContent=w.slice(0,ci);
+ if(!del){ci++;if(ci>w.length){del=true;return setTimeout(type,1500);}}
+ else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length;}}
+ setTimeout(type,del?45:95);})();
+
+// Particles
+const cv=document.getElementById('particles'),cx=cv.getContext('2d');let W,H,pts=[];
+function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;
+ pts=Array.from({length:Math.min(90,W/14)},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35,r:Math.random()*1.8+.6}));}
+resize();addEventListener('resize',resize);
+(function draw(){cx.clearRect(0,0,W,H);
+ for(const p of pts){p.x+=p.vx;p.y+=p.vy;
+  if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+  cx.beginPath();cx.arc(p.x,p.y,p.r,0,7);cx.fillStyle='rgba(120,180,255,.55)';cx.fill();}
+ for(let i=0;i<pts.length;i++)for(let j=i+1;j<pts.length;j++){
+  const a=pts[i],b=pts[j],d=Math.hypot(a.x-b.x,a.y-b.y);
+  if(d<120){cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);
+   cx.strokeStyle='rgba(77,163,255,'+(0.16*(1-d/120))+')';cx.stroke();}}
+ requestAnimationFrame(draw);})();
+
+// Build bars
+document.querySelectorAll('.bars').forEach(el=>{
+ const cls=['','g','p',''];
+ el.dataset.bars.split(',').forEach((h,i)=>{
+  const b=document.createElement('div');b.className='bar '+cls[i%4];b.dataset.h=h;el.appendChild(b);});});
+
+// Reveal + counters + bars on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{
+ if(!e.isIntersecting)return;e.target.classList.add('in');
+ e.target.querySelectorAll('.bar').forEach((b,i)=>setTimeout(()=>b.style.height=b.dataset.h+'%',i*130));
+ e.target.querySelectorAll('.num').forEach(n=>{
+  const end=+n.dataset.count,t0=performance.now();
+  (function tick(t){const p=Math.min((t-t0)/1600,1);
+   n.textContent=Math.round(end*(1-Math.pow(1-p,3))).toLocaleString('en-IN')+(p===1&&end>100?'+':'');
+   if(p<1)requestAnimationFrame(tick);})(t0);});
+ io.unobserve(e.target);}),{threshold:.18});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+// 3D tilt cards
+document.querySelectorAll('.tilt').forEach(card=>{
+ card.addEventListener('mousemove',e=>{
+  const r=card.getBoundingClientRect(),
+        x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
+  card.style.transform='perspective(900px) rotateY('+(x*9)+'deg) rotateX('+(-y*9)+'deg) translateY(-4px)';});
+ card.addEventListener('mouseleave',()=>card.style.transform='');});
+</script>
+</body>
+</html>
