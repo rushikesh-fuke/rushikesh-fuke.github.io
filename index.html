@@ -54,6 +54,7 @@ h2 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-b
 .bar{flex:1;border-radius:6px 6px 2px 2px;background:linear-gradient(180deg,var(--accent),rgba(77,163,255,.25));height:8%;transition:height 1.2s cubic-bezier(.22,1,.36,1)}
 .bar.g{background:linear-gradient(180deg,var(--accent2),rgba(56,214,164,.25))}
 .bar.p{background:linear-gradient(180deg,var(--accent3),rgba(179,136,255,.25))}
+.dash{width:100%;border-radius:12px;border:1px solid var(--line);margin-top:16px;display:block}
 .tags{margin-top:16px;display:flex;gap:8px;flex-wrap:wrap}
 .tag{font-size:.78rem;border:1px solid var(--line);border-radius:999px;padding:3px 11px;color:var(--muted)}
 .repo{display:inline-block;margin-top:18px;color:var(--accent);text-decoration:none;font-weight:700;font-size:.94rem}
@@ -85,7 +86,8 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="btns">
 <a class="btn primary" href="#projects">View Projects ↓</a>
 <a class="btn ghost" href="https://github.com/rushikesh-fuke" target="_blank" rel="noopener">GitHub</a>
-<a class="btn ghost" href="mailto:rushikeshfuke128@gmail.com">Email Me</a>
+<a class="btn ghost" href="Rushikesh_Fuke_Resume.pdf" download>Download Resume</a>
+<a class="btn ghost" href="https://www.linkedin.com/in/rushikesh-fuke-536b02292/" target="_blank" rel="noopener">LinkedIn</a>
 </div>
 </div>
 </header>
@@ -118,7 +120,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="card tilt reveal">
 <h3>Customer Support Analytics</h3>
 <p>Across support interactions, one question changed the average score — what does a zero mean? Separated real satisfaction signals from data artefacts.</p>
-<div class="bars" data-bars="55,72,64,95"></div>
+<img class="dash" src="csat-dashboard.png" alt="Customer support Power BI dashboard">
 <div class="bigstat">32,941 interactions</div>
 <p>71.22% of contacts were billing questions; 51.87% negative sentiment; average CSAT 5.55 on non-zero scores (62.75% of records scored zero).</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
@@ -128,7 +130,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="card tilt reveal">
 <h3>HR Analytics</h3>
 <p>Can we trust the employee exit numbers? Validated employee records and quantified a data-quality issue that could inflate exit counts.</p>
-<div class="bars" data-bars="80,46,68,58"></div>
+<img class="dash" src="hr-dashboard.png" alt="HR analytics dashboard">
 <div class="bigstat">22,214 records</div>
 <p>1,007 future termination dates found; Engineering is the largest department (30.10%), 75.25% work at Headquarters.</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
@@ -179,11 +181,23 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 
 <section>
 <div class="wrap">
+<h2 class="reveal">Education &amp; <span>Training</span></h2>
+<p class="sub reveal">Certified training and degree behind the projects.</p>
+<div class="grid">
+<div class="card reveal"><h3>Certified Data Analyst Program</h3><p>DataMites · Course completion certificate. Hands-on projects in customer segmentation, CSAT analytics, HR analytics and regression analysis — each graded A.</p></div>
+<div class="card reveal"><h3>B.Tech in Agricultural Engineering</h3><p>Maharashtra Institute of Technology · 2022–2026.</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
 <h2 class="reveal">Get in <span>Touch</span></h2>
 <p class="sub reveal">Open to Data Analyst roles across India, including remote opportunities.</p>
 <div class="contact">
 <a class="card reveal" href="mailto:rushikeshfuke128@gmail.com"><div class="label">Email</div><div class="value">rushikeshfuke128@gmail.com</div></a>
 <a class="card reveal" href="https://github.com/rushikesh-fuke" target="_blank" rel="noopener"><div class="label">GitHub</div><div class="value">github.com/rushikesh-fuke</div></a>
+<a class="card reveal" href="https://www.linkedin.com/in/rushikesh-fuke-536b02292/" target="_blank" rel="noopener"><div class="label">LinkedIn</div><div class="value">linkedin.com/in/rushikesh-fuke</div></a>
 <div class="card reveal"><div class="label">Location</div><div class="value">Chhatrapati Sambhajinagar, Maharashtra, India</div></div>
 </div>
 </div>
