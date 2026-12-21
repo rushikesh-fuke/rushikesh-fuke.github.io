@@ -16,6 +16,10 @@
 html{scroll-behavior:smooth}
 body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:radial-gradient(1200px 700px at 80% -10%,#10294f 0%,transparent 55%),radial-gradient(1000px 650px at 8% 108%,#07382c 0%,transparent 55%),linear-gradient(180deg,#050a16,#070d1a 40%,#04070f);color:var(--text);line-height:1.6;overflow-x:hidden}
 #particles{position:fixed;inset:0;z-index:0;pointer-events:none}
+.beam{position:fixed;top:-30%;width:180px;height:130vh;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(125,211,252,.20),rgba(56,214,164,.05) 55%,transparent);filter:blur(26px);transform:rotate(18deg);animation:beamsway 11s ease-in-out infinite alternate;mix-blend-mode:screen}
+.beam.b1{left:12%}.beam.b2{left:46%;animation-delay:-4s;background:linear-gradient(180deg,rgba(179,136,255,.20),rgba(236,72,153,.05) 55%,transparent)}
+.beam.b3{right:10%;animation-delay:-8s}
+@keyframes beamsway{from{transform:rotate(13deg) translateX(-30px);opacity:.65}to{transform:rotate(23deg) translateX(40px);opacity:1}}
 .gridfloor{position:fixed;left:-25%;right:-25%;bottom:-12%;height:46vh;z-index:0;pointer-events:none;background:linear-gradient(transparent 0,rgba(77,163,255,.16) 100%),repeating-linear-gradient(90deg,rgba(77,163,255,.30) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(56,214,164,.26) 0 1px,transparent 1px 44px);transform:perspective(620px) rotateX(64deg);transform-origin:bottom;animation:gridmove 3.2s linear infinite;mask-image:linear-gradient(180deg,transparent,#000 32%)}
 @keyframes gridmove{to{background-position:0 0,0 0,0 44px}}
 .ring{position:fixed;border:1.5px solid rgba(77,163,255,.35);border-radius:50%;z-index:0;pointer-events:none;animation:spin3d 16s linear infinite}
@@ -89,17 +93,17 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 .reveal.in{opacity:1;transform:none}
 
 /* Aurora mesh + cursor spotlight */
-.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(60px) saturate(1.25);mix-blend-mode:screen;opacity:.85}
+.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(42px) saturate(1.45);mix-blend-mode:screen;opacity:1}
 .aurora i{position:absolute;border-radius:50%;mix-blend-mode:screen}
-.aurora i:nth-child(1){width:55vw;height:55vw;left:-8%;top:-14%;background:radial-gradient(closest-side,rgba(37,99,235,.75),transparent 72%);animation:aur1 19s ease-in-out infinite alternate}
-.aurora i:nth-child(2){width:48vw;height:48vw;right:-10%;top:6%;background:radial-gradient(closest-side,rgba(16,185,129,.62),transparent 72%);animation:aur2 24s ease-in-out infinite alternate}
-.aurora i:nth-child(3){width:44vw;height:44vw;left:24%;bottom:-22%;background:radial-gradient(closest-side,rgba(147,51,234,.58),transparent 72%);animation:aur3 21s ease-in-out infinite alternate}
-.aurora i:nth-child(4){width:34vw;height:34vw;right:16%;bottom:-8%;background:radial-gradient(closest-side,rgba(236,72,153,.42),transparent 72%);animation:aur1 27s ease-in-out infinite alternate-reverse}
+.aurora i:nth-child(1){width:55vw;height:55vw;left:-8%;top:-14%;background:radial-gradient(closest-side,rgba(37,99,235,.95),transparent 72%);animation:aur1 19s ease-in-out infinite alternate}
+.aurora i:nth-child(2){width:48vw;height:48vw;right:-10%;top:6%;background:radial-gradient(closest-side,rgba(16,185,129,.85),transparent 72%);animation:aur2 24s ease-in-out infinite alternate}
+.aurora i:nth-child(3){width:44vw;height:44vw;left:24%;bottom:-22%;background:radial-gradient(closest-side,rgba(147,51,234,.82),transparent 72%);animation:aur3 21s ease-in-out infinite alternate}
+.aurora i:nth-child(4){width:34vw;height:34vw;right:16%;bottom:-8%;background:radial-gradient(closest-side,rgba(236,72,153,.66),transparent 72%);animation:aur1 27s ease-in-out infinite alternate-reverse}
 @keyframes aur1{to{transform:translate(14vw,10vh) scale(1.22) rotate(24deg)}}
 @keyframes aur2{to{transform:translate(-12vw,14vh) scale(.86) rotate(-18deg)}}
 @keyframes aur3{to{transform:translate(-10vw,-12vh) scale(1.18) rotate(16deg)}}
 #spot{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(340px circle at var(--cx,50%) var(--cy,40%),rgba(125,211,252,.20),rgba(56,214,164,.08) 42%,transparent 68%);transition:opacity .3s}
-#spotcore{position:fixed;width:14px;height:14px;border-radius:50%;z-index:2;pointer-events:none;left:0;top:0;transform:translate(-50%,-50%);background:radial-gradient(circle,#fff 0,rgba(125,211,252,.95) 35%,transparent 72%);box-shadow:0 0 26px 10px rgba(56,214,164,.45),0 0 60px 26px rgba(77,163,255,.28);opacity:0}
+#spotcore{display:none;position:fixed;width:14px;height:14px;border-radius:50%;z-index:2;pointer-events:none;left:0;top:0;transform:translate(-50%,-50%);background:radial-gradient(circle,#fff 0,rgba(125,211,252,.95) 35%,transparent 72%);box-shadow:0 0 26px 10px rgba(56,214,164,.45),0 0 60px 26px rgba(77,163,255,.28);opacity:0}
 .card{position:relative;overflow:hidden}
 .card::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),hsla(var(--hue,205),95%,65%,.30),transparent 65%)}
 .card:hover::before{opacity:1}
@@ -114,7 +118,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 </style>
 </head>
 <body>
-<div class="aurora"><i></i><i></i><i></i><i></i></div><canvas id="particles"></canvas><div id="spot"></div><div id="spotcore"></div><div class="gridfloor"></div><div class="ring r1"></div><div class="ring r2"></div>
+<div class="aurora"><i></i><i></i><i></i><i></i></div><canvas id="particles"></canvas><div id="spot"></div><div id="spotcore"></div><div class="beam b1"></div><div class="beam b2"></div><div class="beam b3"></div><div class="gridfloor"></div><div class="ring r1"></div><div class="ring r2"></div>
 <div class="glow a"></div><div class="glow b"></div>
 
 <nav><div class="wrap"><a class="logo" href="#">Rushikesh<span>.</span></a>
@@ -314,7 +318,7 @@ addEventListener('touchmove',e=>{const t=e.touches[0];tx=(t.clientX/innerWidth-.
 // Cursor spotlight + colour-changing highlight
 const spot=document.getElementById('spot'),core=document.getElementById('spotcore');
 let sx=innerWidth/2,sy=innerHeight/2,cxp2=sx,cyp2=sy;
-addEventListener('mousemove',e=>{sx=e.clientX;sy=e.clientY;core.style.opacity=1;
+addEventListener('mousemove',e=>{sx=e.clientX;sy=e.clientY;core.style.opacity=0;
  spot.style.setProperty('--cx',sx+'px');spot.style.setProperty('--cy',sy+'px');});
 addEventListener('touchmove',e=>{const t=e.touches[0];sx=t.clientX;sy=t.clientY;
  spot.style.setProperty('--cx',sx+'px');spot.style.setProperty('--cy',sy+'px');},{passive:true});
