@@ -14,19 +14,19 @@
 :root{--bg:#070d1a;--card:rgba(18,28,48,.72);--line:#22314f;--text:#e8eef8;--muted:#9db0cc;--accent:#4da3ff;--accent2:#38d6a4;--accent3:#b388ff}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:radial-gradient(1200px 700px at 80% -10%,#10294f 0%,transparent 55%),radial-gradient(1000px 650px at 8% 108%,#07382c 0%,transparent 55%),linear-gradient(180deg,#050a16,#070d1a 40%,#04070f);color:var(--text);line-height:1.6;overflow-x:hidden}
+body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:radial-gradient(900px 520px at 78% 8%,rgba(88,28,135,.55),transparent 60%),radial-gradient(800px 500px at 12% 88%,rgba(12,74,110,.55),transparent 60%),radial-gradient(600px 380px at 55% 55%,rgba(190,24,93,.20),transparent 65%),linear-gradient(180deg,#02020a,#050514 45%,#010108);color:var(--text);line-height:1.6;overflow-x:hidden}
 #particles{position:fixed;inset:0;z-index:0;pointer-events:none}
-.beam{position:fixed;top:-30%;width:180px;height:130vh;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(125,211,252,.20),rgba(56,214,164,.05) 55%,transparent);filter:blur(26px);transform:rotate(18deg);animation:beamsway 11s ease-in-out infinite alternate;mix-blend-mode:screen}
+.beam{display:none;position:fixed;top:-30%;width:180px;height:130vh;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(125,211,252,.20),rgba(56,214,164,.05) 55%,transparent);filter:blur(26px);transform:rotate(18deg);animation:beamsway 11s ease-in-out infinite alternate;mix-blend-mode:screen}
 .beam.b1{left:12%}.beam.b2{left:46%;animation-delay:-4s;background:linear-gradient(180deg,rgba(179,136,255,.20),rgba(236,72,153,.05) 55%,transparent)}
 .beam.b3{right:10%;animation-delay:-8s}
 @keyframes beamsway{from{transform:rotate(13deg) translateX(-30px);opacity:.65}to{transform:rotate(23deg) translateX(40px);opacity:1}}
-.gridfloor{position:fixed;left:-25%;right:-25%;bottom:-12%;height:46vh;z-index:0;pointer-events:none;background:linear-gradient(transparent 0,rgba(77,163,255,.16) 100%),repeating-linear-gradient(90deg,rgba(77,163,255,.30) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(56,214,164,.26) 0 1px,transparent 1px 44px);transform:perspective(620px) rotateX(64deg);transform-origin:bottom;animation:gridmove 3.2s linear infinite;mask-image:linear-gradient(180deg,transparent,#000 32%)}
+.gridfloor{display:none;position:fixed;left:-25%;right:-25%;bottom:-12%;height:46vh;z-index:0;pointer-events:none;background:linear-gradient(transparent 0,rgba(77,163,255,.16) 100%),repeating-linear-gradient(90deg,rgba(77,163,255,.30) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(56,214,164,.26) 0 1px,transparent 1px 44px);transform:perspective(620px) rotateX(64deg);transform-origin:bottom;animation:gridmove 3.2s linear infinite;mask-image:linear-gradient(180deg,transparent,#000 32%)}
 @keyframes gridmove{to{background-position:0 0,0 0,0 44px}}
-.ring{position:fixed;border:1.5px solid rgba(77,163,255,.35);border-radius:50%;z-index:0;pointer-events:none;animation:spin3d 16s linear infinite}
+.ring{display:none;position:fixed;border:1.5px solid rgba(77,163,255,.35);border-radius:50%;z-index:0;pointer-events:none;animation:spin3d 16s linear infinite}
 .ring.r1{width:520px;height:520px;top:-190px;right:-150px;border-color:rgba(56,214,164,.30)}
 .ring.r2{width:380px;height:380px;bottom:-150px;left:-130px;animation-duration:22s;animation-direction:reverse}
 @keyframes spin3d{from{transform:rotateX(68deg) rotateZ(0)}to{transform:rotateX(68deg) rotateZ(360deg)}}
-.glow{position:fixed;width:560px;height:560px;border-radius:50%;filter:blur(130px);opacity:.35;z-index:0;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
+.glow{display:none;position:fixed;width:560px;height:560px;border-radius:50%;filter:blur(130px);opacity:.35;z-index:0;pointer-events:none;animation:drift 14s ease-in-out infinite alternate}
 .glow.a{background:#1d5fd6;top:-180px;left:-120px}
 .glow.b{background:#0e7a5f;bottom:-220px;right:-140px;animation-delay:-7s}
 @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(90px,60px) scale(1.15)}}
@@ -93,7 +93,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 .reveal.in{opacity:1;transform:none}
 
 /* Aurora mesh + cursor spotlight */
-.aurora{position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(42px) saturate(1.45);mix-blend-mode:screen;opacity:1}
+.aurora{display:none;position:fixed;inset:-20%;z-index:0;pointer-events:none;filter:blur(42px) saturate(1.45);mix-blend-mode:screen;opacity:1}
 .aurora i{position:absolute;border-radius:50%;mix-blend-mode:screen}
 .aurora i:nth-child(1){width:55vw;height:55vw;left:-8%;top:-14%;background:radial-gradient(closest-side,rgba(37,99,235,.95),transparent 72%);animation:aur1 19s ease-in-out infinite alternate}
 .aurora i:nth-child(2){width:48vw;height:48vw;right:-10%;top:6%;background:radial-gradient(closest-side,rgba(16,185,129,.85),transparent 72%);animation:aur2 24s ease-in-out infinite alternate}
@@ -278,42 +278,38 @@ const typed=document.getElementById('typed');let wi=0,ci=0,del=false;
  else{ci--;if(ci===0){del=false;wi=(wi+1)%words.length;}}
  setTimeout(type,del?45:95);})();
 
-// Futuristic 3D background: rotating point-sphere + starfield + mouse parallax
-const cv=document.getElementById('particles'),cx=cv.getContext('2d');let W,H,stars=[],sphere=[],mx=0,my=0,tx=0,ty=0,rot=0;
-function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;
- stars=Array.from({length:170},()=>({x:Math.random()*W,y:Math.random()*H,z:Math.random()*.9+.1,r:Math.random()*1.5+.3,tw:Math.random()*6.28}));
- sphere=[];const N=650,GA=Math.PI*(3-Math.sqrt(5));
- for(let i=0;i<N;i++){const y=1-(i/(N-1))*2,rad=Math.sqrt(1-y*y),th=GA*i;
-  sphere.push({x:Math.cos(th)*rad,y:y,z:Math.sin(th)*rad});}}
+// Galaxy background: milky-way stars + shooting meteors + parallax
+const cv=document.getElementById('particles'),cx=cv.getContext('2d');let W,H,stars=[],meteors=[],mx=0,my=0,tx=0,ty=0;
+function resize(){W=cv.width=innerWidth;H=cv.height=innerHeight;stars=[];
+ for(let i=0;i<420;i++){const band=Math.random()<.55;
+  const bx=Math.random()*W, by=band? (bx*.38+H*.08+(Math.random()-.5)*H*.30) : Math.random()*H;
+  stars.push({x:bx,y:((by%H)+H)%H,z:Math.random()*.9+.1,r:Math.random()*1.7+.3,tw:Math.random()*6.28,
+   c:['255,255,255','170,210,255','255,214,170','216,180,254'][Math.floor(Math.random()*4)]});}}
 resize();addEventListener('resize',resize);
-addEventListener('mousemove',e=>{tx=(e.clientX/innerWidth-.5);ty=(e.clientY/innerHeight-.5);});
-addEventListener('touchmove',e=>{const t=e.touches[0];tx=(t.clientX/innerWidth-.5);ty=(t.clientY/innerHeight-.5);},{passive:true});
-(function draw(t){cx.clearRect(0,0,W,H);mx+=(tx-mx)*.045;my+=(ty-my)*.045;rot+=.0032;
- // stars with parallax + twinkle
- for(const s of stars){const a=.35+.55*Math.abs(Math.sin(t*.001+s.tw));
-  cx.beginPath();cx.arc(s.x-mx*36*s.z,s.y-my*36*s.z,s.r,0,7);
-  cx.fillStyle='rgba(170,210,255,'+a*s.z+')';cx.fill();}
- // 3D sphere
- const R=Math.min(W,H)*.34,cxp=W*.5+mx*70,cyp=H*.46+my*54,
-       cs=Math.cos(rot),sn=Math.sin(rot),tilt=.42+my*.5,ct=Math.cos(tilt),st=Math.sin(tilt);
- const pts=sphere.map(p=>{let x=p.x*cs-p.z*sn,z=p.x*sn+p.z*cs,y=p.y;
-   const y2=y*ct-z*st,z2=y*st+z*ct;return{x:x,y:y2,z:z2};});
- // connecting arcs (latitude feel)
- cx.lineWidth=1;
- for(let i=0;i<pts.length;i+=7){const a=pts[i],b=pts[(i+37)%pts.length];
-  if(a.z>-.15&&b.z>-.15){cx.beginPath();
-   cx.moveTo(cxp+a.x*R,cyp+a.y*R);cx.lineTo(cxp+b.x*R,cyp+b.y*R);
-   cx.strokeStyle='rgba(77,163,255,'+(.10+.14*Math.max(a.z,b.z))+')';cx.stroke();}}
- for(const p of pts){const d=(p.z+1)/2,px=cxp+p.x*R,py=cyp+p.y*R;
-  cx.beginPath();cx.arc(px,py,.7+d*2.1,0,7);
-  cx.fillStyle=p.y>.25?'rgba(56,214,164,'+(.18+d*.75)+')':(p.y<-.35?'rgba(179,136,255,'+(.16+d*.7)+')':'rgba(96,175,255,'+(.18+d*.78)+')');
-  cx.fill();}
- // glowing core
- const g=cx.createRadialGradient(cxp,cyp,0,cxp,cyp,R*1.15);
- g.addColorStop(0,'rgba(77,163,255,.16)');g.addColorStop(.65,'rgba(56,214,164,.05)');g.addColorStop(1,'transparent');
- cx.fillStyle=g;cx.fillRect(cxp-R*1.2,cyp-R*1.2,R*2.4,R*2.4);
+addEventListener('mousemove',e=>{tx=e.clientX/innerWidth-.5;ty=e.clientY/innerHeight-.5;});
+addEventListener('touchmove',e=>{const t=e.touches[0];tx=t.clientX/innerWidth-.5;ty=t.clientY/innerHeight-.5;},{passive:true});
+function spawnMeteor(){meteors.push({x:Math.random()*W*.8+W*.25,y:-30,vx:-(Math.random()*5+6),vy:Math.random()*4+5,life:1});}
+setInterval(()=>{if(Math.random()<.75)spawnMeteor();},2600);spawnMeteor();
+(function draw(t){cx.clearRect(0,0,W,H);mx+=(tx-mx)*.04;my+=(ty-my)*.04;
+ // milky way glow band
+ cx.save();cx.translate(W/2,H/2);cx.rotate(.36);
+ const g=cx.createLinearGradient(0,-H*.30,0,H*.30);
+ g.addColorStop(0,'transparent');g.addColorStop(.5,'rgba(148,163,255,.13)');g.addColorStop(1,'transparent');
+ cx.fillStyle=g;cx.fillRect(-W,-H*.30,W*2,H*.60);cx.restore();
+ for(const s of stars){const a=.30+.65*Math.abs(Math.sin(t*.0012+s.tw));
+  cx.beginPath();cx.arc(s.x-mx*42*s.z,s.y-my*42*s.z,s.r,0,7);
+  cx.fillStyle='rgba('+s.c+','+(a*s.z)+')';cx.fill();
+  if(s.r>1.55){cx.beginPath();cx.arc(s.x-mx*42*s.z,s.y-my*42*s.z,s.r*3.4,0,7);
+   cx.fillStyle='rgba('+s.c+',.10)';cx.fill();}}
+ meteors=meteors.filter(m=>m.life>0&&m.x>-160&&m.y<H+160);
+ for(const m of meteors){m.x+=m.vx;m.y+=m.vy;m.life-=.008;
+  const tail=130,grad=cx.createLinearGradient(m.x,m.y,m.x-m.vx*tail/9,m.y-m.vy*tail/9);
+  grad.addColorStop(0,'rgba(255,255,255,'+(.95*m.life)+')');
+  grad.addColorStop(.35,'rgba(125,211,252,'+(.55*m.life)+')');grad.addColorStop(1,'transparent');
+  cx.strokeStyle=grad;cx.lineWidth=2.4;cx.lineCap='round';
+  cx.beginPath();cx.moveTo(m.x,m.y);cx.lineTo(m.x-m.vx*tail/9,m.y-m.vy*tail/9);cx.stroke();
+  cx.beginPath();cx.arc(m.x,m.y,2.6,0,7);cx.fillStyle='rgba(255,255,255,'+m.life+')';cx.fill();}
  requestAnimationFrame(draw);})(0);
-
 
 // Cursor spotlight + colour-changing highlight
 const spot=document.getElementById('spot'),core=document.getElementById('spotcore');
