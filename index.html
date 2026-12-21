@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rushikesh Fuke — Data Analyst</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230b1220'/><text x='50' y='66' font-size='44' font-family='Arial' font-weight='bold' fill='%234da3ff' text-anchor='middle'>RF</text></svg>">
+<meta property="og:title" content="Rushikesh Fuke — Data Analyst">
+<meta property="og:description" content="SQL, Python, Power BI and Excel projects with real business findings.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://rushikesh-fuke.github.io/">
 <meta name="description" content="Rushikesh Fuke, Data Analyst. SQL, Python, Power BI and Excel projects: customer segmentation, HR analytics, customer satisfaction, profitability and healthcare data.">
 <style>
 :root{--bg:#070d1a;--card:rgba(18,28,48,.72);--line:#22314f;--text:#e8eef8;--muted:#9db0cc;--accent:#4da3ff;--accent2:#38d6a4;--accent3:#b388ff}
@@ -16,6 +21,12 @@ body{font-family:'Segoe UI',system-ui,-apple-system,Arial,sans-serif;background:
 .glow.b{background:#0e7a5f;bottom:-220px;right:-140px;animation-delay:-7s}
 @keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(90px,60px) scale(1.15)}}
 .wrap{max-width:980px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+nav{position:fixed;top:0;left:0;right:0;z-index:10;background:rgba(7,13,26,.78);backdrop-filter:blur(12px);border-bottom:1px solid rgba(34,49,79,.7)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:13px;padding-bottom:13px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--text);text-decoration:none}.logo span{color:var(--accent)}
+.navlinks{display:flex;gap:22px}.navlinks a{color:var(--muted);text-decoration:none;font-size:.94rem;font-weight:600}
+.navlinks a:hover{color:var(--accent2)}
+@media(max-width:640px){.navlinks a:not(:last-child){display:none}}
 header{min-height:92vh;display:flex;align-items:center;text-align:center}
 .hero{width:100%;padding:60px 0}
 .badge{display:inline-block;border:1px solid var(--line);background:rgba(56,214,164,.08);border-radius:999px;padding:6px 16px;color:var(--accent2);font-size:.85rem;margin-bottom:22px;animation:fadeUp .8s ease both}
@@ -77,12 +88,15 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <canvas id="particles"></canvas>
 <div class="glow a"></div><div class="glow b"></div>
 
+<nav><div class="wrap"><a class="logo" href="#">Rushikesh<span>.</span></a>
+<div class="navlinks"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
 <header>
 <div class="wrap hero">
 <div class="badge"><i></i>Open to Data Analyst roles across India, including remote</div>
 <h1>Rushikesh <span class="grad">Fuke</span></h1>
 <div class="role">Data Analyst — I turn data into <b id="typed"></b><span class="cursor"></span></div>
 <p class="intro">SQL, Python, Power BI and Excel projects that answer real business questions — customer segmentation, HR analytics, customer satisfaction, profitability and healthcare data.</p>
+<p class="intro" style="margin-top:14px;color:var(--accent2);font-weight:600">★ A grades on 4 DataMites analytics projects</p>
 <div class="btns">
 <a class="btn primary" href="#projects">View Projects ↓</a>
 <a class="btn ghost" href="https://github.com/rushikesh-fuke" target="_blank" rel="noopener">GitHub</a>
@@ -101,6 +115,18 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 </div>
 </div>
 
+<section>
+<div class="wrap">
+<h2 class="reveal">What I <span>Do</span></h2>
+<p class="sub reveal">The work I can do for a team from day one.</p>
+<div class="grid">
+<div class="card reveal"><h3>📊 Dashboards & KPI Reporting</h3><p>Power BI dashboards that track the numbers a business runs on — volume, satisfaction, response time, workforce.</p></div>
+<div class="card reveal"><h3>🔍 SQL Analysis</h3><p>Multi-table joins, aggregations and data-quality checks that turn raw records into answers managers can trust.</p></div>
+<div class="card reveal"><h3>🎯 Segmentation & Insights</h3><p>Python clustering and statistical analysis to find which customers to target and where money is leaking.</p></div>
+</div>
+</div>
+</section>
+
 <section id="projects">
 <div class="wrap">
 <h2 class="reveal">Featured <span>Projects</span></h2>
@@ -114,6 +140,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="bigstat">3,900 shoppers</div>
 <p>4 customer segments found with K-means clustering; Footwear flagged as the first category to test discounts on (+$2.72 average spend).</p>
 <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Excel</span></div>
+<details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: cleaned 3,900 records, compared subscription and age groups, ran K-means (K=4) and profiled each segment for campaign targeting.</p></details>
 <a class="repo" href="https://github.com/rushikesh-fuke/customer-membership-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
@@ -124,6 +151,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="bigstat">32,941 interactions</div>
 <p>71.22% of contacts were billing questions; 51.87% negative sentiment; average CSAT 5.55 on non-zero scores (62.75% of records scored zero).</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
+<details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: SQL extraction, Excel review, Power BI model with weekday trends, channel mix, state map, contact reasons, response-time and sentiment analysis.</p></details>
 <a class="repo" href="https://github.com/rushikesh-fuke/customer-support-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
@@ -134,6 +162,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="bigstat">22,214 records</div>
 <p>1,007 future termination dates found; Engineering is the largest department (30.10%), 75.25% work at Headquarters.</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
+<details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: validated 22,214 records for duplicates, missing values and date quality; used a cutoff-based termination count so future dates do not inflate exits.</p></details>
 <a class="repo" href="https://github.com/rushikesh-fuke/hr-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
@@ -144,6 +173,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="bigstat">50 startups</div>
 <p>Regression and visual analysis of spend vs profit.</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Power BI</span></div>
+<details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: multiple linear regression of R&D, administration and marketing spend against profit, with visual comparison across three states.</p></details>
 <a class="repo" href="https://github.com/rushikesh-fuke/startup-profitability-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
@@ -154,6 +184,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 <div class="bigstat">MySQL reporting</div>
 <p>Repeat admissions and same-day discharges surfaced for operations.</p>
 <div class="tags"><span class="tag">MySQL</span><span class="tag">Joins</span><span class="tag">Aggregation</span></div>
+<details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: MySQL joins across patient, admission, doctor and province tables to summarise repeat admissions and same-day discharges.</p></details>
 <a class="repo" href="https://github.com/rushikesh-fuke/healthcare-admissions-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
@@ -161,7 +192,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 </div>
 </section>
 
-<section>
+<section id="skills">
 <div class="wrap">
 <h2 class="reveal">Technical <span>Skills</span></h2>
 <p class="sub reveal">Tools I use to clean, query, analyse and visualise data.</p>
@@ -171,7 +202,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 </div>
 </section>
 
-<section class="about">
+<section class="about" id="about">
 <div class="wrap">
 <h2 class="reveal">About <span>Me</span></h2>
 <p class="reveal">I'm a Data Analyst based in Chhatrapati Sambhajinagar, Maharashtra, India, trained through the Certified Data Analyst Program at DataMites, with a B.Tech in Agricultural Engineering from Maharashtra Institute of Technology (2022–2026).</p>
@@ -192,7 +223,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 
 <section>
 <div class="wrap">
-<h2 class="reveal">Get in <span>Touch</span></h2>
+<h2 class="reveal" id="contact">Get in <span>Touch</span></h2>
 <p class="sub reveal">Open to Data Analyst roles across India, including remote opportunities.</p>
 <div class="contact">
 <a class="card reveal" href="mailto:rushikeshfuke128@gmail.com"><div class="label">Email</div><div class="value">rushikeshfuke128@gmail.com</div></a>
