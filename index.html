@@ -105,7 +105,7 @@ footer{padding:52px 0 38px;text-align:center;color:var(--muted);font-size:.9rem;
 #spot{display:none;position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(340px circle at var(--cx,50%) var(--cy,40%),rgba(125,211,252,.20),rgba(56,214,164,.08) 42%,transparent 68%);transition:opacity .3s}
 #spotcore{display:none;position:fixed;width:14px;height:14px;border-radius:50%;z-index:2;pointer-events:none;left:0;top:0;transform:translate(-50%,-50%);background:radial-gradient(circle,#fff 0,rgba(125,211,252,.95) 35%,transparent 72%);box-shadow:0 0 26px 10px rgba(56,214,164,.45),0 0 60px 26px rgba(77,163,255,.28);opacity:0}
 .card{position:relative;overflow:hidden}
-.card::before{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),hsla(var(--hue,205),95%,65%,.30),transparent 65%)}
+.card::before{display:none;content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),hsla(var(--hue,205),95%,65%,.30),transparent 65%)}
 .card:hover::before{opacity:1}
 .card:hover{border-color:hsla(var(--hue,205),95%,68%,.85);box-shadow:0 20px 48px rgba(0,0,0,.5),0 0 34px hsla(var(--hue,205),95%,60%,.38)}
 .card:hover h3{color:hsl(var(--hue,205),95%,76%)}
@@ -116,7 +116,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 @media(hover:none){#spotcore{display:none}}
 
 .statbox{position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.22,1,.36,1),border-color .35s,box-shadow .35s;cursor:pointer}
-.statbox::before{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),hsla(var(--hue,205),95%,65%,.32),transparent 65%)}
+.statbox::before{display:none;content:'';position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(220px circle at var(--mx,50%) var(--my,50%),hsla(var(--hue,205),95%,65%,.32),transparent 65%)}
 .statbox:hover{transform:translateY(-8px) scale(1.07);border-color:hsla(var(--hue,205),95%,68%,.9);box-shadow:0 22px 50px rgba(0,0,0,.55),0 0 36px hsla(var(--hue,205),95%,60%,.42);z-index:3}
 .statbox:hover::before{opacity:1}
 .statbox .num{font-size:2.35rem;transition:transform .35s}
