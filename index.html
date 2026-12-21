@@ -122,6 +122,21 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 .statbox .num{font-size:2.35rem;transition:transform .35s}
 .statbox:hover .num{transform:scale(1.14)}
 .burst{position:fixed;z-index:3;pointer-events:none;border-radius:50%;transform:translate(-50%,-50%)}
+
+#projects .card{cursor:pointer}
+.openhint{display:inline-block;margin-top:12px;font-weight:700;color:var(--accent2);font-size:.92rem}
+#modal{position:fixed;inset:0;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(2,4,14,.78);backdrop-filter:blur(10px)}
+#modal.open{display:flex}
+.modalbox{max-width:780px;width:100%;max-height:88vh;overflow:auto;background:linear-gradient(165deg,rgba(24,34,64,.97),rgba(8,12,28,.98));border:1px solid rgba(125,211,252,.45);border-radius:22px;padding:34px;box-shadow:0 30px 90px rgba(0,0,0,.7),0 0 50px rgba(77,163,255,.28);animation:popin .38s cubic-bezier(.22,1.36,.36,1)}
+@keyframes popin{from{transform:scale(.86) translateY(30px);opacity:0}to{transform:scale(1) translateY(0);opacity:1}}
+.modalbox h3{font-size:1.7rem;margin-bottom:8px}
+.modalbox h4{color:var(--accent2);margin:20px 0 6px;font-size:1rem;text-transform:uppercase;letter-spacing:.06em}
+.modalbox p,.modalbox li{color:#c7d2e8}
+.modalbox ul{padding-left:20px}
+.modalbox img.dash{width:100%;border-radius:14px;margin:14px 0}
+.modalclose{float:right;background:rgba(255,255,255,.08);border:1px solid var(--line);color:#fff;width:40px;height:40px;border-radius:50%;font-size:1.15rem;cursor:pointer}
+.modalclose:hover{background:rgba(236,72,153,.35);transform:rotate(90deg)}
+.modalclose{transition:all .3s}
 @media(max-width:560px){header{min-height:auto}.hero{padding:64px 0 30px}}
 </style>
 </head>
@@ -182,7 +197,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 <p>4 customer segments found with K-means clustering; Footwear flagged as the first category to test discounts on (+$2.72 average spend).</p>
 <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Excel</span></div>
 <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: cleaned 3,900 records, compared subscription and age groups, ran K-means (K=4) and profiled each segment for campaign targeting.</p></details>
-<a class="repo" href="https://github.com/rushikesh-fuke/customer-membership-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+<span class="openhint">Open project ↗</span><br><a class="repo" href="https://github.com/rushikesh-fuke/customer-membership-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
 <div class="card tilt reveal">
@@ -193,7 +208,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 <p>71.22% of contacts were billing questions; 51.87% negative sentiment; average CSAT 5.55 on non-zero scores (62.75% of records scored zero).</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
 <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: SQL extraction, Excel review, Power BI model with weekday trends, channel mix, state map, contact reasons, response-time and sentiment analysis.</p></details>
-<a class="repo" href="https://github.com/rushikesh-fuke/customer-support-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+<span class="openhint">Open project ↗</span><br><a class="repo" href="https://github.com/rushikesh-fuke/customer-support-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
 <div class="card tilt reveal">
@@ -204,7 +219,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 <p>1,007 future termination dates found; Engineering is the largest department (30.10%), 75.25% work at Headquarters.</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Power BI</span></div>
 <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: validated 22,214 records for duplicates, missing values and date quality; used a cutoff-based termination count so future dates do not inflate exits.</p></details>
-<a class="repo" href="https://github.com/rushikesh-fuke/hr-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+<span class="openhint">Open project ↗</span><br><a class="repo" href="https://github.com/rushikesh-fuke/hr-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
 <div class="card tilt reveal">
@@ -215,7 +230,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 <p>Regression and visual analysis of spend vs profit.</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">Excel</span><span class="tag">Power BI</span></div>
 <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: multiple linear regression of R&D, administration and marketing spend against profit, with visual comparison across three states.</p></details>
-<a class="repo" href="https://github.com/rushikesh-fuke/startup-profitability-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+<span class="openhint">Open project ↗</span><br><a class="repo" href="https://github.com/rushikesh-fuke/startup-profitability-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
 <div class="card tilt reveal">
@@ -226,7 +241,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 <p>Repeat admissions and same-day discharges surfaced for operations.</p>
 <div class="tags"><span class="tag">MySQL</span><span class="tag">Joins</span><span class="tag">Aggregation</span></div>
 <details style="margin-top:14px"><summary style="cursor:pointer;color:var(--accent2);font-weight:600;font-size:.92rem">How I did it</summary><p style="margin-top:8px">Approach: MySQL joins across patient, admission, doctor and province tables to summarise repeat admissions and same-day discharges.</p></details>
-<a class="repo" href="https://github.com/rushikesh-fuke/healthcare-admissions-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
+<span class="openhint">Open project ↗</span><br><a class="repo" href="https://github.com/rushikesh-fuke/healthcare-admissions-analytics" target="_blank" rel="noopener">View on GitHub ↗</a>
 </div>
 
 </div>
@@ -277,6 +292,7 @@ h1:hover .grad{filter:hue-rotate(60deg)}
 
 <footer>© Rushikesh Fuke · Data Analyst · Built with data, coffee and curiosity</footer>
 
+<div id="modal" role="dialog" aria-modal="true"><div class="modalbox"><button class="modalclose" id="modalclose" aria-label="Close">✕</button><div id="modalcontent"></div></div></div>
 <script>
 // Typing effect
 const words=['decisions.','dashboards.','insights.','growth.'];
@@ -372,6 +388,46 @@ addEventListener('click',e=>{
  core.animate([{width:'10px',height:'10px',opacity:1},{width:'120px',height:'120px',opacity:0}],
   {duration:560,easing:'ease-out'}).onfinish=()=>core.remove();
 });
+
+
+// Project viewer inside portfolio
+const PROJECTS={
+'Customer Membership Analytics':{q:'Which shoppers would benefit from a membership trial?',tools:'Python · SQL · Excel · K-means',
+ findings:['3,900 US shoppers grouped into 4 K-means segments by buying behaviour.','Segments: weekly shoppers without subscription (382), subscribers (1,053), younger non-subscribers (1,227), older non-subscribers (1,238).','Footwear flagged first for discount testing — discounted purchases averaged $61.80 vs $59.08 without discount (+$2.72).','Card purchases: 1,329 totalling $79,685; ages 18–24 had the highest average card spend ($61.62); winter was the strongest season ($61.97).'],
+ approach:'Cleaned 3,900 records, compared subscription and age groups, ran K-means clustering (K=4), then profiled each segment so a campaign team knows exactly who to target first.',
+ repo:'https://github.com/rushikesh-fuke/customer-membership-analytics'},
+'Customer Support Analytics':{q:'What is really driving customer dissatisfaction — and can the CSAT average be trusted?',tools:'SQL · Power BI',img:'csat-dashboard.png',
+ findings:['32,941 support interactions analysed.','Billing questions dominate: 23,462 contacts (71.22%) — fixing billing clarity is the biggest lever.','Negative / very negative sentiment: 51.87% of interactions.','4,168 interactions breached SLA.','Average CSAT is 5.55 on non-zero scores, but 62.75% of records score zero and the source brief never defines zero — so the headline average is misleading without that caveat.'],
+ approach:'SQL extraction and Excel review, then a Power BI model covering weekday trends, channel mix, state map, contact reasons, response time and sentiment.',
+ repo:'https://github.com/rushikesh-fuke/customer-support-analytics'},
+'HR Analytics':{q:'Can we trust the employee exit numbers?',tools:'SQL · Power BI',img:'hr-dashboard.png',
+ findings:['22,214 employee records reviewed; average age 38.43.','Headquarters: 16,715 employees (75.25%); Remote: 5,499 (24.75%).','Engineering is the largest department: 6,686 (30.10%); Ohio is the largest state: 18,025 (81.14%).','3,929 records have termination dates, but 1,007 are dated after the cutoff — counting them would inflate exits. Only 2,922 terminations had actually occurred by the cutoff.'],
+ approach:'Validated all records for duplicates, missing values and date quality, then used a cutoff-based termination count so future-dated records do not distort attrition reporting.',
+ repo:'https://github.com/rushikesh-fuke/hr-analytics'},
+'Startup Profitability Analytics':{q:'Which types of spending are most closely linked to profit?',tools:'SQL · Excel · Power BI · Regression',
+ findings:['50 startups across three US states compared.','R&D, administration and marketing spend tested against profit with multiple linear regression.','Visual comparison by state shows where spending patterns differ and which spend tracks profit most closely.'],
+ approach:'Built a regression model of R&D, administration and marketing spend against profit, supported by visual analysis across the three states.',
+ repo:'https://github.com/rushikesh-fuke/startup-profitability-analytics'},
+'Healthcare Admissions Analytics':{q:'How do repeat admissions and same-day discharges show up across hospital records?',tools:'MySQL · Joins · Aggregation',
+ findings:['Admissions and patient records modelled in MySQL with multi-table joins.','Repeat admissions surfaced per patient for follow-up and care planning.','Same-day discharges identified for operations and bed-management review.'],
+ approach:'MySQL joins across patient, admission, doctor and province tables, with aggregation to summarise repeat admissions and same-day discharges.',
+ repo:'https://github.com/rushikesh-fuke/healthcare-admissions-analytics'}};
+const modal=document.getElementById('modal'),mcontent=document.getElementById('modalcontent');
+function openProject(title){const p=PROJECTS[title];if(!p)return;
+ mcontent.innerHTML='<h3>'+title+'</h3><p style="color:var(--accent2);font-weight:700">'+p.tools+'</p>'
+ +'<h4>Business question</h4><p>'+p.q+'</p>'
+ +(p.img?'<img class="dash" src="'+p.img+'" alt="'+title+' dashboard">':'')
+ +'<h4>Key findings</h4><ul>'+p.findings.map(f=>'<li>'+f+'</li>').join('')+'</ul>'
+ +'<h4>How I did it</h4><p>'+p.approach+'</p>'
+ +'<p style="margin-top:22px"><a class="btn primary" href="'+p.repo+'" target="_blank" rel="noopener">View code & files on GitHub ↗</a></p>';
+ modal.classList.add('open');document.body.style.overflow='hidden';}
+function closeProject(){modal.classList.remove('open');document.body.style.overflow='';}
+document.querySelectorAll('#projects .card').forEach(card=>{
+ card.addEventListener('click',e=>{if(e.target.closest('a,details,summary'))return;
+  openProject(card.querySelector('h3').textContent.trim());});});
+document.getElementById('modalclose').addEventListener('click',closeProject);
+modal.addEventListener('click',e=>{if(e.target===modal)closeProject();});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeProject();});
 
 // Build bars
 document.querySelectorAll('.bars').forEach(el=>{
